@@ -62,7 +62,7 @@ Hyperparameter tuning took about 19 minutes on our machine.
 ## Team
 | Name | Student ID |
 |---|---|
-| `<Syafinka Zahra Riandina>` | `<5003241002>` |
-| `<Dan Rasendria Haviawan>` | `<5003241003>` |
-| `<Ailsa Sidra Abduldjalil>` | `<5003241046>` |
-| `<Raissa Azalia Gavra Kyla Az Zahra>` | `<5003241084>` |
+| Syafinka Zahra Riandina | 5003241002 |
+| Dan Rasendria Haviawan | 5003241003 |
+| Ailsa Sidra Abduldjalil | 5003241046 |
+| Raissa Azalia Gavra Kyla Az Zahra | 5003241084 |
